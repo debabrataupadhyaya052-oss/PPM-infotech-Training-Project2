@@ -1,0 +1,174 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+}
+
+/* Main Container */
+
+.main-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 15px;
+}
+
+/* Form Card */
+
+.form-card {
+    width: 100%;
+    max-width: 480px;
+    background: #ffffff;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+/* Header */
+
+.form-header {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    padding: 35px 20px;
+    color: white;
+}
+
+.user-icon {
+    width: 65px;
+    height: 65px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    font-size: 30px;
+}
+
+.form-header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.form-header p {
+    font-size: 14px;
+    margin: 0;
+    opacity: 0.9;
+}
+
+/* Form Body */
+
+.form-body {
+    padding: 35px;
+}
+
+.form-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+/* Input Box */
+
+.input-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-box > i:first-child {
+    position: absolute;
+    left: 15px;
+    color: #777;
+    font-size: 17px;
+    z-index: 2;
+}
+
+.input-box .form-control {
+    height: 50px;
+    padding: 10px 42px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.input-box .form-control:focus {
+    border-color: #6a11cb;
+    box-shadow: 0 0 0 3px rgba(106, 17, 203, 0.12);
+}
+
+.password-toggle {
+    position: absolute;
+    right: 15px;
+    cursor: pointer;
+    color: #777;
+    z-index: 3;
+}
+
+/* Checkbox */
+
+.form-check-label {
+    font-size: 13px;
+    color: #555;
+}
+
+/* Signup Button */
+
+.signup-btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.signup-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(37, 117, 252, 0.3);
+}
+
+/* Login Text */
+
+.login-text {
+    font-size: 14px;
+    color: #666;
+}
+
+.login-text a {
+    color: #6a11cb;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.login-text a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive */
+
+@media (max-width: 576px) {
+
+    .form-body {
+        padding: 25px 20px;
+    }
+
+    .form-header h1 {
+        font-size: 27px;
+    }
+
+}
